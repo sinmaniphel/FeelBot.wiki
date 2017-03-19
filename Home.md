@@ -1,0 +1,4 @@
+Welcome to the FeelBot wiki!
+
+R&D Docs : 
+https://karpathy.github.io/2015/05/21/rnn-effectiveness/
